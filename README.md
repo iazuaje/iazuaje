@@ -3,7 +3,18 @@
 </p>
 
 <p align="center">
-  working on this stuff...
-  <br><br>
-  <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/4e2ad761-afd6-4fbd-9664-4caa06979255" />
+  <pre style="display: inline-block; text-align: left; font-size: 16px;">
+┌───────────────────────────────┐
+│ $ dev-status                  │
+│                               │
+│ > project: active             │
+│ > progress: ongoing           │
+│ > tasks: coding | debugging   │
+│ > uptime: ∞                   │
+└───────────────────────────────┘
+  </pre>
+</p>
+
+<p align="center">
+  <img width="220" height="220" alt="hammer gif" src="https://media.tenor.com/F-CfTC0b1bwAAAAM/hammer.gif" />
 </p>
